@@ -1,0 +1,42 @@
+.big {
+            width: 250px;
+            margin: 50px auto;
+            padding: 20px;
+            border: 2px solid #333;
+            border-radius: 10px;
+            background-color: #f9f9f9;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+        /* تنسيق شاشة العرض (حقل النص) */
+ #scr{
+        width: 100%;
+        height: 40px;
+         font-size: 20px;
+        text-align: left; /* لجعل الأرقام تظهر من اليسار لليمين */
+        direction: ltr;
+         margin-bottom: 15px;
+        padding: 5px;
+        box-sizing: border-box;
+ }
+        /* تنسيق أزرار الأرقام والعمليات */
+.buttons {
+         display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 10px;
+}
+input[type="button"]{
+         padding: 15px;
+        font-size: 18px;
+         cursor: pointer;
+        border: 1px solid #ccc;
+         border-radius: 5px;
+        background-color: #fff;
+ }
+input[type="button"]:hover {
+        background-color: #e0e0e0;
+}
+        /* زر المسح وزر اليساوي بألوان مختلفة */
+.clear{ 
+        background-color: #ff4d4d; color: blue;
+ }
+.equal{ background-color: #4caf50; color: blue; }
