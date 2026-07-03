@@ -16,3 +16,6 @@ function equal(){
         youssef.value="erorr";
     }
 }
+function habsh(){
+    alert('thank you');
+}
